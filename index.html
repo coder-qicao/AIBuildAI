@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="AiBuildAi: Autonomous Machine Learning Engineering through Collaborative AI Agents">
+  <meta name="keywords" content="AiBuildAi, ML Agent, Autonomous ML, AI Agents, Machine Learning Engineering">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AiBuildAi: Autonomous ML Engineering through Collaborative AI Agents</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+
+  <style>
+    p {
+      text-align: justify;
+      font-size: 16px;
+    }
+
+    ol {
+      text-align: justify;
+    }
+
+    body {
+      font-family: 'Noto Sans', sans-serif;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      text-align: justify;
+    }
+
+    .footer .icon-link {
+      font-size: 25px;
+      color: #000;
+    }
+
+    .link-block a {
+      margin-top: 5px;
+      margin-bottom: 5px;
+    }
+
+    .teaser .hero-body {
+      padding-top: 0;
+      padding-bottom: 3rem;
+    }
+
+    .teaser {
+      font-family: 'Google Sans', sans-serif;
+    }
+
+    .publication-title {
+      font-family: 'Google Sans', sans-serif;
+    }
+
+    .publication-authors {
+      font-family: 'Google Sans', sans-serif;
+    }
+
+    .publication-authors a {
+      color: hsl(204, 86%, 53%) !important;
+    }
+
+    .publication-authors a:hover {
+      text-decoration: underline;
+    }
+
+    .author-block {
+      display: inline-block;
+    }
+
+    pre {
+      background-color: #f5f5f5;
+      padding: 1rem;
+      border-radius: 4px;
+      overflow-x: auto;
+    }
+
+    .news-item {
+      margin-bottom: 0.5rem;
+    }
+
+    .content ul {
+      margin-left: 1.5rem;
+    }
+
+    /* Major section title with gray bar background */
+    .major-title-wrapper {
+      background-color: #f5f5f5;
+      padding: 1rem 0;
+      margin: 2rem 0 1.5rem 0;
+      width: 100%;
+    }
+
+    .major-title {
+      font-family: 'Google Sans', sans-serif;
+      font-size: 3rem;
+      font-weight: 700;
+      text-align: center;
+      margin: 0;
+      color: #363636;
+    }
+
+    /* Regular section title */
+    .section-title {
+      font-family: 'Google Sans', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .subsection-title {
+      font-family: 'Google Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 500;
+      text-align: center;
+      margin-bottom: 1rem;
+      margin-top: 2rem;
+    }
+
+    /* Image styling with rounded corners and shadow */
+    .figure-image {
+      display: block;
+      margin: 0 auto;
+      max-width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      background-color: #fafafa;
+      padding: 10px;
+    }
+
+    .figure-caption {
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+      margin-top: 12px;
+      font-style: italic;
+    }
+
+    .image-container {
+      margin: 2rem 0;
+    }
+
+    .content-section {
+      padding: 2rem 0;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Title Section -->
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">AiBuildAi: Autonomous Machine Learning Engineering through Collaborative AI Agents</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">AiBuildAi Team</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="https://github.com/coder-qicao/AIBuildAI"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- News Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="section-title">News</h2>
+    <div class="content has-text-centered">
+      <p><strong>[2026-03] Our project AiBuildAi and <a href="https://github.com/coder-qicao/AIBuildAI">Code</a> are released.</strong></p>
+    </div>
+  </div>
+</section>
+
+<!-- Introduction Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="section-title">Introduction</h2>
+    <div class="content">
+      <p>
+        Machine learning engineering involves complex, multi-step workflows: understanding a problem, selecting appropriate models, writing training and inference code, debugging, hyperparameter tuning, and evaluating results. These tasks are time-consuming even for experienced practitioners and often require iterative trial-and-error.
+      </p>
+      <p>
+        We introduce <strong>AiBuildAi</strong>, a framework for autonomous machine learning engineering through collaborative AI agents. AiBuildAi decomposes the ML engineering pipeline into specialized sub-tasks, each handled by a dedicated AI agent. These agents collaborate to autonomously tackle real-world ML competitions, from data exploration and feature engineering to model training, evaluation, and submission generation.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- AiBuildAi Major Title with Gray Bar -->
+<div class="major-title-wrapper">
+  <h1 class="major-title">AiBuildAi</h1>
+</div>
+
+<!-- Overview Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="section-title">Overview</h2>
+    <div class="content">
+      <p>
+        Traditional approaches to automating ML workflows rely on fixed pipelines (e.g., AutoML) that lack the flexibility to handle diverse, open-ended tasks. AiBuildAi takes a fundamentally different approach: it leverages <strong>collaborative AI agents</strong> that reason, plan, and execute code autonomously, adapting to each unique problem. Key capabilities include:
+      </p>
+      <ul>
+        <li>Autonomous end-to-end ML engineering from problem understanding to submission</li>
+        <li>Multi-agent collaboration with specialized roles (planning, coding, debugging, evaluation)</li>
+        <li>Robust rule-compliance detection and plagiarism checking via dedicated detector agents</li>
+        <li>Scalable evaluation on real-world Kaggle competitions through MLE-Bench integration</li>
+      </ul>
+    </div>
+
+    <div class="image-container">
+      <img src="static/images/overview.png" alt="AiBuildAi Overview" class="figure-image">
+      <p class="figure-caption">Overview of the AiBuildAi framework: collaborative AI agents autonomously handle the full ML engineering pipeline.</p>
+    </div>
+
+    <div class="content">
+      <p>
+        AiBuildAi operates through a coordinated pipeline: (1) <strong>Problem Analysis</strong> - understanding the competition task, data format, and evaluation metrics; (2) <strong>Solution Planning</strong> - designing an approach including model selection, feature engineering, and training strategy; (3) <strong>Code Generation & Execution</strong> - writing, running, and iteratively debugging ML code; (4) <strong>Evaluation & Submission</strong> - grading outputs against ground truth and generating final submissions.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Multi-Agent Architecture Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="section-title">Multi-Agent Architecture</h2>
+    <div class="content">
+      <p>
+        AiBuildAi employs a multi-agent architecture where each agent specializes in a specific aspect of the ML workflow. The agents communicate and coordinate through a shared context, enabling them to build upon each other's outputs and iteratively improve the solution.
+      </p>
+    </div>
+
+    <div class="image-container">
+      <img src="static/images/architecture.png" alt="Multi-Agent Architecture" class="figure-image">
+      <p class="figure-caption">The multi-agent architecture of AiBuildAi, showing how specialized agents collaborate on ML tasks.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Safety & Compliance Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="section-title">Safety & Compliance</h2>
+    <div class="content">
+      <p>
+        A critical component of AiBuildAi is its integrated safety layer. Dedicated <strong>detector agents</strong> analyze both generated code and execution logs to ensure rule compliance and detect potential plagiarism. This includes checking for prohibited operations, verifying that solutions are original, and ensuring all outputs meet competition requirements.
+      </p>
+    </div>
+
+    <div class="image-container">
+      <img src="static/images/safety.png" alt="Safety and Compliance" class="figure-image">
+      <p class="figure-caption">The safety and compliance pipeline ensures rule-adherence and originality of generated solutions.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Evaluation Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="section-title">Evaluation on MLE-Bench</h2>
+    <div class="content">
+      <p>
+        We evaluate AiBuildAi on <strong>MLE-Bench</strong>, a comprehensive benchmark comprising real-world Kaggle competitions spanning diverse ML domains including computer vision, natural language processing, tabular data, and more. AiBuildAi demonstrates strong performance across a wide range of competition types, showcasing its generalization capabilities.
+      </p>
+    </div>
+
+    <div class="image-container">
+      <img src="static/images/results.png" alt="Evaluation Results" class="figure-image">
+      <p class="figure-caption">Performance of AiBuildAi across diverse Kaggle competitions on MLE-Bench.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Key Results Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="section-title">Key Results</h2>
+    <div class="content">
+      <p>
+        AiBuildAi achieves competitive performance on real-world ML competitions, demonstrating the viability of autonomous, agent-driven ML engineering. The system successfully handles end-to-end workflows across diverse domains without human intervention.
+      </p>
+      <ul>
+        <li>Successfully completes complex ML competitions spanning multiple domains</li>
+        <li>Generates clean, executable code with proper data handling and model training</li>
+        <li>Iteratively debugs and improves solutions through agent collaboration</li>
+        <li>Maintains compliance with competition rules through automated detection</li>
+      </ul>
+    </div>
+
+    <div class="image-container">
+      <img src="static/images/key_results.png" alt="Key Results" class="figure-image">
+      <p class="figure-caption">Summary of key results showing AiBuildAi's performance across different competition categories.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Explore More Section -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="section-title">Explore More</h2>
+    <div class="content has-text-centered">
+      <p>
+        Explore more about our approach, the agent architecture, and experimental results in our <a href="https://github.com/coder-qicao/AIBuildAI">GitHub repository</a>!
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Reference Section -->
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop">
+    <h2 class="section-title">Reference</h2>
+    <div class="content has-text-centered">
+      <p>If you find our work useful, please give us a cite:</p>
+    </div>
+    <pre><code>@misc{aibuildai2026,
+    title={AiBuildAi: Autonomous Machine Learning Engineering through Collaborative AI Agents},
+    author={AiBuildAi Team},
+    year={2026}
+}</code></pre>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <p>
+        This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+      </p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
